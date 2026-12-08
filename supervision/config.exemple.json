@@ -1,0 +1,24 @@
+{
+  "calendars": [
+    {
+      "name": "Emploi du temps",
+      "icsUrl": "https://calendar.google.com/...",
+      "embedUrl": "https://calendar.google.com/..."
+    },
+    {
+      "name": "Devoirs",
+      "icsUrl": "https://calendar.google.com/...",
+      "embedUrl": "https://calendar.google.com/...",
+      "todo": true
+    }
+  ],
+  "shortcuts": [
+    { "label": "GitHub", "target": "https://github.com" }
+  ],
+  "machines": {
+    "Mon serveur": ["192.168.1.10", "100.64.0.1"],
+    "Mon routeur": ["192.168.1.1", null]
+  },
+  "latitude": 48.85,
+  "longitude": 2.35
+}

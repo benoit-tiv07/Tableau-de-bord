@@ -1,0 +1,21 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Données locales (bases, sauvegardes, config personnelle)
+supervision/data/*
+!supervision/data/.gitkeep
+*.db
+*.sqlite3
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Éditeur / système
+.vscode/
+.idea/
+.DS_Store
